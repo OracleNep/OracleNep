@@ -1,88 +1,52 @@
 # OracleNep
 
-Java security, AppSec automation, and open-source code audit tooling.
+**Application security · AI agent security · Security tooling**
 
-I focus on Java/Spring code audit, vulnerability research, security tooling, and AI-assisted review workflows. My current work is centered on turning manual audit steps into reproducible tools: attack-surface extraction, heuristic SAST rules, report generation, human-in-the-loop AI triage, and responsible disclosure materials.
+I research Java / Spring applications and Agent / MCP trust boundaries, and build tools that make security work reproducible. My work spans source review, vulnerability validation, coordinated disclosure, and remediation follow-up.
 
-## Focus Areas
+[Website](https://oraclenep.github.io/) · [Research notes](https://oraclenep.github.io/research/) · [SoybeanSeclab](https://github.com/Team-intN18-SoybeanSeclab)
 
-- Java / Spring / Shiro / Dubbo code audit
-- AppSec, SDL, SAST rules, SARIF reports, and CI workflows
-- Web vulnerability research: SSRF, XXE, SpEL/OGNL/JNDI, path traversal, file upload, authorization bypass
-- Open-source security tooling and upstream collaboration
-- AI-assisted code review, Agent tool-call security, and MCP security baselines
+## Selected projects
 
-## Selected Work
+Personal and team projects, selected for practical security work and agent engineering. Stars are repository counts as of **2026-11-14**.
 
-### JavaSecAtlas
+| Project | Stars | Work |
+| --- | ---: | --- |
+| [Phantom](https://github.com/Team-intN18-SoybeanSeclab/Phantom) | 692 | **Team.** Browser extension for recursive asset discovery, API mapping, batch checks, custom rules, and exports. |
+| [AgentFlowDesk](https://github.com/OracleNep/AgentFlowDesk) | 65 | **Personal.** Local Python CLI for context packs, agent instructions, run logs, diffs, checks, and review reports. |
+| [prtseek](https://github.com/Team-intN18-SoybeanSeclab/prtseek) | 53 | **Team, based on ARTEX.** Four-role CTF agent with shared budgets, evidence records, interruption handling, and isolated experiments. |
+| [prtstrike](https://github.com/Team-intN18-SoybeanSeclab/prtstrike) | 48 | **Team.** Go command-and-control framework with a web console, peer-node coordination, and task management for authorized labs. |
+| [JavaSecAtlas](https://github.com/Team-intN18-SoybeanSeclab/JavaSecAtlas) | 2 | **Team.** v1.2.0 Java / Spring audit workbench with permission context, SARIF import, report generation, and AI-assisted review. |
 
-[JavaSecAtlas](https://github.com/Team-intN18-SoybeanSeclab/JavaSecAtlas) is a lightweight Java white-box audit workspace for Java/Spring projects. It connects attack-surface extraction, heuristic SAST rules, report generation, a local browser GUI, and OpenAI-compatible Agent review into a reproducible workflow.
+[prtseek update history](https://github.com/Team-intN18-SoybeanSeclab/prtseek/blob/master/CHANGELOG.md) · [JavaSecAtlas v1.2.0 notes](https://github.com/Team-intN18-SoybeanSeclab/JavaSecAtlas/blob/main/docs/release-v1.2.0.md)
 
-- Public release: [v0.1.0-alpha](https://github.com/Team-intN18-SoybeanSeclab/JavaSecAtlas/releases/tag/v0.1.0-alpha)
-- Extracts Spring routes and common Shiro / Spring Security permission annotations
-- Includes heuristic rules for SSRF, XXE, SpEL, path traversal, and file upload risks
-- Generates JSON, Markdown, HTML, and SARIF reports
-- Provides a local GUI and AI-assisted review with source-context retrieval
-- Demo result: 2 Java files, 5 Spring routes, 14 audit findings, 4 unit tests passed
+## Security research and disclosure
 
-Project material:
+- **NocoDB — [GHSA-hjgf-2f3h-4962](https://github.com/nocodb/nocodb/security/advisories/GHSA-hjgf-2f3h-4962):** server-side request forgery via integration remote fetch. Published **2026-11-02**, **High / CVSS 8.5**, with **OracleNep credited as the reporter**. The advisory describes internal-network access and integration-secret exposure, with remediation across releases 2026.08.0 and 2026.10.1.
+- **DeepSeek Harness — [public research report #853](https://github.com/deepseek-ai/deepseek-harness/discussions/853):** authentication and trust-boundary analysis of the `dsh web` control plane, tested on 0.1.0-rc.6. The report distinguishes local-process access from remote exposure under non-loopback configurations and proposes authentication and authorization improvements.
+- **Private GHSA reporting — Flowise and Strapi:** submitted reports through GitHub's private security advisory workflow. As of 2026-11-14, one Flowise advisory remains in **draft** and three Strapi reports remain in **triage**. These are not published advisories; technical details remain private during coordination with maintainers.
 
-- [Project brief](https://github.com/Team-intN18-SoybeanSeclab/JavaSecAtlas/blob/main/docs/project-brief.md)
-- [Demo results](https://github.com/Team-intN18-SoybeanSeclab/JavaSecAtlas/blob/main/docs/demo-results.md)
-- [5-minute walkthrough](https://github.com/Team-intN18-SoybeanSeclab/JavaSecAtlas/blob/main/docs/project-walkthrough.md)
-- [Screenshots](https://github.com/Team-intN18-SoybeanSeclab/JavaSecAtlas/tree/main/docs/assets)
+Selected identifiers from individual and team vulnerability reporting: [CVE-2025-7181](https://www.cve.org/CVERecord?id=CVE-2025-7181), [CVE-2025-7175](https://www.cve.org/CVERecord?id=CVE-2025-7175), CNVD-2026-10837, and CNVD-2025-17734.
 
-Current boundary: JavaSecAtlas is an audit-assistance and rule-prototyping tool. It does not claim full interprocedural taint analysis or automatic exploit confirmation.
+## Upstream contributions
 
-### PHP php-src Contributor
+| Contribution | Status | Change |
+| --- | --- | --- |
+| [VulnClaw #75](https://github.com/Netw0rkNoob/VulnClaw/pull/75) | Merged | Bounded solve-frontier recovery, fallback exploration, CLI events, and regression coverage when open intents are exhausted before the goal is complete. |
+| [PHP #22261](https://github.com/php/php-src/pull/22261) | Merged | Documentation and test-comment maintenance for `ext/intl` error conventions. |
+| [PHP #22223](https://github.com/php/php-src/pull/22223) | Open for review | Aligns `request_parse_body()` handling of `max_input_vars` with INI behavior, with PHPT tests and compatibility notes. |
 
-I contribute to the official [php/php-src](https://github.com/php/php-src) repository, with current work around HTTP request-body parsing behavior and internationalization extension documentation.
+Statuses checked on 2026-11-14.
 
-- [php-src #22223](https://github.com/php/php-src/pull/22223): aligns `request_parse_body()` handling of `max_input_vars` with INI behavior for negative input, with PHPT regression coverage, NEWS, and UPGRADING notes. Current status should be checked before formal use because the PR is still under upstream review.
-- [php-src #22261](https://github.com/php/php-src/pull/22261): merged documentation and test-comment maintenance for `ext/intl` error conventions.
+## Research and practice
 
-This work covers upstream synchronization, minimal patch design, PHPT tests, CI validation, compatibility notes, and maintainer review.
+- **Application security:** Java / Spring code review, authorization and business-logic boundaries, vulnerability reproduction, root-cause analysis, and remediation validation.
+- **AI agent security:** tool execution, MCP permissions, control-plane authentication, approval flows, recovery behavior, and evidence records.
+- **Security engineering:** Python, Java, JavaScript, Semgrep / CodeQL workflows, SARIF processing, automated reporting, and CI checks.
+- **Authorized security practice:** incident triage, host-security checks, impact assessment, hardening recommendations, and retesting.
 
-### Browser-Side Web Asset Analysis
+Technical notes, currently in Chinese:
 
-I also maintain and productize browser-extension based workflows for authorized SRC and Web asset analysis. The focus is page asset discovery, API extraction, sensitive-information detection, scope control, export formats, and compliance boundaries.
-
-Public details and repository links will be added after the current documentation and release materials are cleaned up.
-
-## Responsible Security Work
-
-Some vulnerability research, SRC submissions, and authorized exercise materials are intentionally not public. When shared, they are redacted to protect affected systems and respect responsible disclosure boundaries.
-
-Areas I can discuss in interviews or private review:
-
-- Java/Web vulnerability reproduction and root-cause analysis
-- Source/sink reasoning, exploit prerequisites, and remediation design
-- Authorized attack-and-defense exercise review
-- CTF and challenge writeups focused on Web/Java and code-audit methodology
-- Converting recurring vulnerability patterns into rules, checklists, and regression samples
-
-## Current Roadmap
-
-The public work I am currently consolidating:
-
-- Apache Shiro / Dubbo read-only audit notes and attack-surface maps
-- JavaSecAtlas v0.2 roadmap: SARIF import, configurable source/sink rules, better Java parsing, and finding-status workflow
-- MCP-Security-Lab: Agent / MCP tool-permission checks, Prompt Injection cases, and report templates
-- JavaVulnRegression: vulnerable/fixed Java samples for rule validation
-- Browser-extension security workflow documentation and release packaging
-
-## Tooling
-
-![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=github-actions&logoColor=white)
-![SARIF](https://img.shields.io/badge/SARIF-Code_Scanning-2D6CDF?style=flat-square)
-![AppSec](https://img.shields.io/badge/AppSec-Code_Audit-0A7B83?style=flat-square)
-
-## GitHub
-
-![GitHub stats](https://github-readme-stats.vercel.app/api?username=OracleNep&show_icons=true&theme=transparent)
-
-Team: [Team-intN18-SoybeanSeclab](https://github.com/Team-intN18-SoybeanSeclab)
+- [Java JNDI lookup boundaries](https://oraclenep.github.io/research/java-jndi-lookup-boundary.html)
+- [SpEL evaluation contexts](https://oraclenep.github.io/research/java-spel-evaluation-context.html)
+- [JavaSecAtlas audit workflow series](https://oraclenep.github.io/research/javasecatlas-series.html)
