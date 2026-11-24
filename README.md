@@ -8,15 +8,15 @@ I research Java / Spring applications and Agent / MCP trust boundaries, and buil
 
 ## Selected projects
 
-Personal and team projects, selected for practical security work and agent engineering. Stars are repository counts as of **2026-11-14**.
+Projects selected for practical security work and agent engineering.
 
-| Project | Stars | Work |
-| --- | ---: | --- |
-| [Phantom](https://github.com/Team-intN18-SoybeanSeclab/Phantom) | 692 | **Team.** Browser extension for recursive asset discovery, API mapping, batch checks, custom rules, and exports. |
-| [AgentFlowDesk](https://github.com/OracleNep/AgentFlowDesk) | 65 | **Personal.** Local Python CLI for context packs, agent instructions, run logs, diffs, checks, and review reports. |
-| [prtseek](https://github.com/Team-intN18-SoybeanSeclab/prtseek) | 53 | **Team, based on ARTEX.** Four-role CTF agent with shared budgets, evidence records, interruption handling, and isolated experiments. |
-| [prtstrike](https://github.com/Team-intN18-SoybeanSeclab/prtstrike) | 48 | **Team.** Go command-and-control framework with a web console, peer-node coordination, and task management for authorized labs. |
-| [JavaSecAtlas](https://github.com/Team-intN18-SoybeanSeclab/JavaSecAtlas) | 2 | **Team.** v1.2.0 Java / Spring audit workbench with permission context, SARIF import, report generation, and AI-assisted review. |
+| Project | Work |
+| --- | --- |
+| [Phantom](https://github.com/Team-intN18-SoybeanSeclab/Phantom) | Browser extension for recursive asset discovery, API mapping, batch checks, custom rules, and exports. |
+| [AgentFlowDesk](https://github.com/OracleNep/AgentFlowDesk) | Local Python CLI for context packs, agent instructions, run logs, diffs, checks, and review reports. |
+| [prtseek](https://github.com/Team-intN18-SoybeanSeclab/prtseek) | Based on ARTEX. Four-role CTF agent with shared budgets, evidence records, interruption handling, and isolated experiments. |
+| [prtstrike](https://github.com/Team-intN18-SoybeanSeclab/prtstrike) | Go command-and-control framework with a web console, peer-node coordination, and task management for authorized labs. |
+| [JavaSecAtlas](https://github.com/Team-intN18-SoybeanSeclab/JavaSecAtlas) | v1.2.0 Java / Spring audit workbench with permission context, SARIF import, report generation, and AI-assisted review. |
 
 [prtseek update history](https://github.com/Team-intN18-SoybeanSeclab/prtseek/blob/master/CHANGELOG.md) · [JavaSecAtlas v1.2.0 notes](https://github.com/Team-intN18-SoybeanSeclab/JavaSecAtlas/blob/main/docs/release-v1.2.0.md)
 
