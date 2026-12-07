@@ -25,18 +25,6 @@ Projects selected for practical security work and agent engineering.
 - **DeepSeek Harness — [public research report #853](https://github.com/deepseek-ai/deepseek-harness/discussions/853):** authentication and trust-boundary analysis of the `dsh web` control plane, tested on 0.1.0-rc.6. The report distinguishes local-process access from remote exposure under non-loopback configurations and proposes authentication and authorization improvements.
 - **Private GHSA reporting — Flowise and Strapi:** submitted reports through GitHub's private security advisory workflow.
 
-
-
-## Upstream contributions
-
-| Contribution | Status | Change |
-| --- | --- | --- |
-| [VulnClaw #75](https://github.com/Netw0rkNoob/VulnClaw/pull/75) | Merged | Bounded solve-frontier recovery, fallback exploration, CLI events, and regression coverage when open intents are exhausted before the goal is complete. |
-| [PHP #22261](https://github.com/php/php-src/pull/22261) | Merged | Documentation and test-comment maintenance for `ext/intl` error conventions. |
-
-
-Statuses checked on 2026-11-14.
-
 ## Research and practice
 
 - **Application security:** Java / Spring code review, authorization and business-logic boundaries, vulnerability reproduction, root-cause analysis, and remediation validation.
