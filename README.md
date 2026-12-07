@@ -15,9 +15,9 @@ Projects selected for practical security work and agent engineering.
 | [Phantom](https://github.com/Team-intN18-SoybeanSeclab/Phantom) | Browser extension for recursive asset discovery, API mapping, batch checks, custom rules, and exports. |
 | [prtseek](https://github.com/Team-intN18-SoybeanSeclab/prtseek) | Based on ARTEX. Four-role CTF agent with shared budgets, evidence records, interruption handling, and isolated experiments. |
 | [prtstrike](https://github.com/Team-intN18-SoybeanSeclab/prtstrike) | Go command-and-control framework with a web console, peer-node coordination, and task management for authorized labs. |
-| [JavaSecAtlas](https://github.com/Team-intN18-SoybeanSeclab/JavaSecAtlas) | v1.2.0 Java / Spring audit workbench with permission context, SARIF import, report generation, and AI-assisted review. |
+| [VulnClaw](https://github.com/Netw0rkNoob/VulnClaw) | Python CLI that chains an AI agent, MCP tools, and pentest skills, so one natural-language instruction drives recon, vulnerability discovery, exploitation, and reporting. |
 
-[prtseek update history](https://github.com/Team-intN18-SoybeanSeclab/prtseek/blob/master/CHANGELOG.md) · [JavaSecAtlas v1.2.0 notes](https://github.com/Team-intN18-SoybeanSeclab/JavaSecAtlas/blob/main/docs/release-v1.2.0.md)
+[prtseek update history](https://github.com/Team-intN18-SoybeanSeclab/prtseek/blob/master/CHANGELOG.md)
 
 ## Security research and disclosure
 
